@@ -1,10 +1,9 @@
 module tjv
 
-go 1.22.6
+go 1.25.0
 
 require (
 	github.com/gdamore/tcell/v2 v2.7.1
-	github.com/jawher/mow.cli v1.2.0
 	github.com/rivo/tview v0.0.0-20240818110301-fd649dbf1223
 )
 
@@ -15,5 +14,5 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/sys v0.17.0 // indirect
 	golang.org/x/term v0.17.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
